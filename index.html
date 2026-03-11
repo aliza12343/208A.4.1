@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cat Breeds Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Bootstrap for carousel -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+    <!-- Axios CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>🐱 Cat Breed Explorer</h1>
+        <p class="subtitle">Discover the world's most fascinating cat breeds</p>
+      </header>
+
+      <div id="controls">
+        <div id="select-wrapper">
+          <label for="breedSelect">Choose a Breed</label>
+          <select id="breedSelect">
+            <option value="">-- Select a breed --</option>
+          </select>
+        </div>
+        <button id="getFavouritesBtn">❤️ View Favourites</button>
+      </div>
+
+      <!-- Progress bar -->
+      <div id="progressContainer">
+        <div id="progressBar" style="width: 0%"></div>
+      </div>
+
+      <!-- Carousel -->
+      <div id="carouselContainer">
+        <div id="carouselInner" class="carousel-track"></div>
+        <button id="prevBtn" class="carousel-btn">&#8592;</button>
+        <button id="nextBtn" class="carousel-btn">&#8594;</button>
+      </div>
+
+      <!-- Info Dump -->
+      <div id="infoDump"></div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <!-- Toggle between fetch and axios by switching the script src -->
+    <script type="module" src="axios.js"></script>
+  </body>
+</html>
